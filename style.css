@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    paddiing:0;
+}
+
+nav{
+    padding:15px 0;
+    border-bottom: 2px  solid #e6e6e6;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+nav a{
+    text-decoration:none;
+    font-family:"poppins" sans-serif;
+    color:#555;
+}
+nav li:hover a{
+    color: orangered;
+}
+
+nav .submenu{
+    position:absolute;
+    display:block;
+    background-color: white;
+    border: 1 px solid #020202;
+    border-top:5px solid orangered;
+    min-width:200px;
+    padding:20px;
+    opacity:0;
+    visibility:hidden;  
+    transition:0.3s;
+    margin-top:50px;
+}
+nav li:hover .submenu{
+    opacity:1;
+    visibility:visible;
+    margin-top:0;
+}
+
+nav li.submenu li:hover a{
+    margin-left: 10px;
+}
